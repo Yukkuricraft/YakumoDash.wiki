@@ -22,7 +22,7 @@ Primary features consist of:
 ### WIP Features
 - Cluster/Server State Dashboard
   - Visualization of server/cluster metrics
-  - Hey you should fix that prometheus server or find a replacement :)))) @remiscarlet
+  - Hey me, you should fix that prometheus server or set up a replacement :))))
 - Fleshed out "cluster/container sync"
   - Functionality for "one click" syncing of plugins/configs/world data between different clusters and containers.
 - Fully interactive web console
