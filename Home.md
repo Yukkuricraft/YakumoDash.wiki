@@ -1,13 +1,13 @@
-## Welcome to the YakumoDash wiki!
+# Welcome to the YakumoDash wiki!
 
 How to wiki
 - Aaaaa
 
-#### What Is This
+## What Is This
 
 YakumoDash is a web UI dashboard for managing the containerized [Yukkuricraft backend](https://github.com/Yukkuricraft/Yukkuricraft) minecraft servers.
 
-##### Current Features
+### Current Features
 Primary features consist of:
 - Environment or "Cluster" management
   - The ability to create, clone, or delete entire servers and all associated infrastructure and configs with just a few clicks of the button
@@ -19,7 +19,10 @@ Primary features consist of:
   - "One click" backup restores.
 
 
-##### WIP Features
+### WIP Features
+- Cluster/Server State Dashboard
+  - Visualization of server/cluster metrics
+  - Hey you should fix that prometheus server or find a replacement :)))) @remiscarlet
 - Fleshed out "cluster/container sync"
   - Functionality for "one click" syncing of plugins/configs/world data between different clusters and containers.
 - Fully interactive web console
